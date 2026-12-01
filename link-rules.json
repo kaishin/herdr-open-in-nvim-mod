@@ -1,0 +1,6 @@
+[
+  {
+    "kind": "file",
+    "pattern": "(?i)\\.(c|cc|cpp|cxx|h|hh|hpp|m|mm|swift|rs|go|py|rb|php|java|kt|kts|cs|scala|js|jsx|mjs|cjs|ts|tsx|vue|svelte|lua|vim|sh|bash|zsh|fish|sql|css|scss|html|xml|json|jsonc|toml|ya?ml|md|mdx|txt)$"
+  }
+]

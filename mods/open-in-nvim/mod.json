@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Open in Neovim",
+  "overlay": { "kind": "dialog", "width": 300, "height": 64 },
+  "palette": [
+    {
+      "title": "Open in Neovim…",
+      "command": "mod.open",
+      "args": { "name": "open-in-nvim" },
+      "words": "nvim vim edit file picker split"
+    }
+  ]
+}
